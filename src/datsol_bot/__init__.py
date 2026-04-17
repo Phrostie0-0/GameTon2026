@@ -1,0 +1,1 @@
+"""DatsSol bot package."""
